@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | AI Review Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-panel">
+      <a class="brand" href="index.html"><span class="brand-mark">AI</span><span>Review Assistant</span></a>
+      <div>
+        <p class="eyebrow">Welcome Back</p>
+        <h1>Login to your dashboard</h1>
+        <p class="auth-copy">Access code review, debugging, fix suggestions, and quality scoring tools.</p>
+      </div>
+      <form class="auth-form" id="login-form">
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" placeholder="student@example.com" required>
+        <label for="login-password">Password</label>
+        <input id="login-password" name="password" type="password" placeholder="Enter password" required>
+        <button class="primary-btn full-btn" type="submit">Login</button>
+        <p class="form-message" id="login-message" aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">New user? <a href="signup.html">Create an account</a></p>
+    </section>
+    <aside class="auth-visual">
+      <img src="assets/ai-code-review-hero.png" alt="AI assistant dashboard preview">
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

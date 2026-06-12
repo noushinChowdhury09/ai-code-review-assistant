@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Based Code Review & Debugging Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-scan" viewBox="0 0 24 24"><path d="M4 7V4h3M17 4h3v3M20 17v3h-3M7 20H4v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 12h10M8 9h8M9 15h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="icon-bug" viewBox="0 0 24 24"><path d="M8 8a4 4 0 0 1 8 0v7a4 4 0 0 1-8 0V8Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 9h14M5 15h14M3 12h4M17 12h4M7 4l2 2M17 4l-2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="icon-fix" viewBox="0 0 24 24"><path d="m14 7 3 3-8 8H6v-3l8-8Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 5l3 3M5 5h6M5 9h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="icon-score" viewBox="0 0 24 24"><path d="M5 19V5h14v14H5Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 15l3-3 2 2 4-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="AI Code Review home">
+      <span class="brand-mark">AI</span>
+      <span>Review Assistant</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#workflow">Workflow</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="#scope">Scope</a>
+    </nav>
+    <div class="header-actions">
+      <a class="ghost-action" href="login.html">Login</a>
+      <a class="header-action" href="signup.html">Sign Up</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-image" src="assets/ai-code-review-hero.png" alt="AI code review assistant analyzing software bugs on a developer dashboard">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Smart Developer Support Platform</p>
+        <h1>AI-Based Code Review & Debugging Assistant</h1>
+        <p class="hero-copy">
+          Review code, understand bugs, receive fix suggestions, and track quality
+          from one connected project dashboard.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="signup.html">Create Account</a>
+          <a class="secondary-btn" href="dashboard.html">Open Dashboard</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="Project highlights">
+      <div><strong>4</strong><span>Connected tools</span></div>
+      <div><strong>AI</strong><span>Review engine</span></div>
+      <div><strong>Fast</strong><span>Debug feedback</span></div>
+      <div><strong>Secure</strong><span>Student-ready flow</span></div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Core Features</p>
+        <h2>Click any feature icon to open it in the dashboard</h2>
+        <p>The website now behaves like a proper product flow with landing page, authentication screens, and a working feature dashboard.</p>
+      </div>
+      <div class="feature-grid feature-links">
+        <a class="feature-card" href="dashboard.html#review" aria-label="Open automated code review">
+          <svg class="feature-icon"><use href="#icon-scan"></use></svg>
+          <h3>Automated Code Review</h3>
+          <p>Scan pasted code for structure, logic, style, and maintainability issues.</p>
+        </a>
+        <a class="feature-card" href="dashboard.html#debug" aria-label="Open debugging assistant">
+          <svg class="feature-icon"><use href="#icon-bug"></use></svg>
+          <h3>Debug Assistant</h3>
+          <p>Explain errors and show the likely reason behind failing code.</p>
+        </a>
+        <a class="feature-card" href="dashboard.html#fixes" aria-label="Open fix recommendations">
+          <svg class="feature-icon"><use href="#icon-fix"></use></svg>
+          <h3>Fix Recommendations</h3>
+          <p>Generate corrected snippets and safer implementation ideas.</p>
+        </a>
+        <a class="feature-card" href="dashboard.html#quality" aria-label="Open quality score">
+          <svg class="feature-icon"><use href="#icon-score"></use></svg>
+          <h3>Quality Score</h3>
+          <p>View a score based on readability, reliability, performance, and security.</p>
+        </a>
+      </div>
+    </section>
+
+    <section id="workflow" class="workflow">
+      <div class="workflow-copy">
+        <p class="eyebrow">Workflow</p>
+        <h2>From login to code improvement</h2>
+        <p>Create an account, open the dashboard, paste code, run analysis, and move through review, debug, fixes, and quality sections.</p>
+      </div>
+      <div class="timeline" aria-label="Assistant workflow">
+        <div class="step"><span>1</span><div><h3>Sign Up or Login</h3><p>Use the account screens to enter the project experience.</p></div></div>
+        <div class="step"><span>2</span><div><h3>Submit Code</h3><p>Paste source code into the dashboard editor.</p></div></div>
+        <div class="step"><span>3</span><div><h3>Run AI Review</h3><p>The page generates a sample review report instantly.</p></div></div>
+        <div class="step"><span>4</span><div><h3>Navigate Features</h3><p>Use the clickable icons to jump between project tools.</p></div></div>
+      </div>
+    </section>
+
+    <section id="scope" class="section split-section">
+      <div>
+        <p class="eyebrow">Project Scope</p>
+        <h2>A complete front-end presentation for your topic</h2>
+        <p>This website can be shown as the visual interface for your AI-Based Code Review & Debugging Assistant project.</p>
+      </div>
+      <div class="scope-list">
+        <div><h3>Login System</h3><p>Static demo authentication using browser storage for presentation purposes.</p></div>
+        <div><h3>Feature Dashboard</h3><p>Clickable icon tools redirect users to code review, debugging, fixes, and score sections.</p></div>
+        <div><h3>Project Explanation</h3><p>Clear sections explain the problem, solution, workflow, and outcome.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>AI-Based Code Review & Debugging Assistant</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

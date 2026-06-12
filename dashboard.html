@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | AI Review Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dashboard-page">
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-scan" viewBox="0 0 24 24"><path d="M4 7V4h3M17 4h3v3M20 17v3h-3M7 20H4v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7 12h10M8 9h8M9 15h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="icon-bug" viewBox="0 0 24 24"><path d="M8 8a4 4 0 0 1 8 0v7a4 4 0 0 1-8 0V8Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 9h14M5 15h14M3 12h4M17 12h4M7 4l2 2M17 4l-2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="icon-fix" viewBox="0 0 24 24"><path d="m14 7 3 3-8 8H6v-3l8-8Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 5l3 3M5 5h6M5 9h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="icon-score" viewBox="0 0 24 24"><path d="M5 19V5h14v14H5Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 15l3-3 2 2 4-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <aside class="app-sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">AI</span><span>Review</span></a>
+    <nav class="tool-nav" aria-label="Dashboard tools">
+      <a href="#review" title="Code Review"><svg><use href="#icon-scan"></use></svg><span>Review</span></a>
+      <a href="#debug" title="Debug Assistant"><svg><use href="#icon-bug"></use></svg><span>Debug</span></a>
+      <a href="#fixes" title="Fix Recommendations"><svg><use href="#icon-fix"></use></svg><span>Fixes</span></a>
+      <a href="#quality" title="Quality Score"><svg><use href="#icon-score"></use></svg><span>Score</span></a>
+    </nav>
+    <a class="logout-link" href="index.html" id="logout-link">Logout</a>
+  </aside>
+
+  <main class="app-main">
+    <header class="app-topbar">
+      <div>
+        <p class="eyebrow">Project Dashboard</p>
+        <h1>Code Review Workspace</h1>
+      </div>
+      <a class="header-action" href="index.html">Home</a>
+    </header>
+
+    <section id="review" class="workspace-section">
+      <div class="tool-heading">
+        <svg class="feature-icon"><use href="#icon-scan"></use></svg>
+        <div><h2>Automated Code Review</h2><p>Paste code below and run the demo analysis.</p></div>
+      </div>
+      <textarea id="code-input" spellcheck="false">function getUser(id) {
+  const users = ["Asha", "Noor", "Ravi"];
+  for (let i = 0; i < users.length - 1; i++) {
+    if (i == id) return users[i];
+  }
+}</textarea>
+      <button class="primary-btn" id="run-review" type="button">Run Review</button>
+    </section>
+
+    <section id="debug" class="workspace-section">
+      <div class="tool-heading">
+        <svg class="feature-icon"><use href="#icon-bug"></use></svg>
+        <div><h2>Debug Assistant</h2><p>Detected bugs and plain-language explanations appear here.</p></div>
+      </div>
+      <div class="result-box" id="debug-result">Run a review to display debugging feedback.</div>
+    </section>
+
+    <section id="fixes" class="workspace-section">
+      <div class="tool-heading">
+        <svg class="feature-icon"><use href="#icon-fix"></use></svg>
+        <div><h2>Fix Recommendations</h2><p>Suggested corrected code and improvement steps.</p></div>
+      </div>
+      <pre class="code-result" id="fix-result">No fix generated yet.</pre>
+    </section>
+
+    <section id="quality" class="workspace-section">
+      <div class="tool-heading">
+        <svg class="feature-icon"><use href="#icon-score"></use></svg>
+        <div><h2>Quality Score</h2><p>Review score based on readability, logic, reliability, and safety.</p></div>
+      </div>
+      <div class="score-card">
+        <strong id="quality-score">--</strong>
+        <span id="quality-label">Run analysis to calculate score</span>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up | AI Review Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+  <main class="auth-shell">
+    <section class="auth-panel">
+      <a class="brand" href="index.html"><span class="brand-mark">AI</span><span>Review Assistant</span></a>
+      <div>
+        <p class="eyebrow">Create Account</p>
+        <h1>Start reviewing code</h1>
+        <p class="auth-copy">Sign up to open the dashboard and explore all connected assistant features.</p>
+      </div>
+      <form class="auth-form" id="signup-form">
+        <label for="signup-name">Full Name</label>
+        <input id="signup-name" name="name" type="text" placeholder="Your name" required>
+        <label for="signup-email">Email</label>
+        <input id="signup-email" name="email" type="email" placeholder="student@example.com" required>
+        <label for="signup-password">Password</label>
+        <input id="signup-password" name="password" type="password" placeholder="Minimum 6 characters" minlength="6" required>
+        <button class="primary-btn full-btn" type="submit">Sign Up</button>
+        <p class="form-message" id="signup-message" aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">Already registered? <a href="login.html">Login here</a></p>
+    </section>
+    <aside class="auth-visual">
+      <img src="assets/ai-code-review-hero.png" alt="AI assistant dashboard preview">
+    </aside>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
